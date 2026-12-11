@@ -8,8 +8,6 @@
 | 2 | **Scheduling algorithms** | A lottery-based scheduler (LBS) and a multilevel feedback queue (MLFQ), selectable at build time next to the stock round-robin. |
 | 3 | **Copy-on-write fork** | `fork` shares pages between parent and child and copies a page only when one of them writes to it. |
 
-The project is built on the 2022 version of xv6-riscv, and everything below describes what it adds to that base. All sources are under `src/`.
-
 ## 1. System calls
 
 Six system calls were added (numbers 22 to 27 in `kernel/syscall.h`):
