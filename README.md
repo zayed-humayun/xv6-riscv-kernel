@@ -1,4 +1,5 @@
 # xv6-riscv-kernel
+## Course project for CSE321 (Operating Systems), BRAC University, Fall 2023. Published here in December 2026.
 
 [xv6](https://github.com/mit-pdos/xv6-riscv) is MIT's small teaching operating system for multiprocessor RISC-V. This project extends its kernel in three ways:
 
